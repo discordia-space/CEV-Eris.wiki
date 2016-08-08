@@ -19,6 +19,7 @@
 ## Как влить правки в мастер так, чтобы твои коммиты встали сверху, друг за другом
 
 У себя на компе выполняешь:
+
 git checkout master
 
 git pull git@github.com:Algol12/CEV-Eris.git master
