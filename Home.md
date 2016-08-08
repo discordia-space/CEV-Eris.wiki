@@ -26,6 +26,7 @@ git pull git@github.com:Algol12/CEV-Eris.git master
 git checkout sample_branch_123
 
 //морально приготовился разрешать конфликты
+
 git rebase master
 
 git checkout master
@@ -33,4 +34,5 @@ git checkout master
 git merge —no-ff sample_branch_123
 
 //Убедился, что все коммиты, относящиеся к обновлению из нашей ветки встали поверх последнего коммита мастера
+
 git push git@github.com:Algol12/CEV-Eris.git master
