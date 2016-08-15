@@ -1,5 +1,7 @@
 # Welcome to the CEV-Eris wiki!
 
+##[Гуглодок с аналитикой по задачам](https://docs.google.com/document/d/1eQR-NoiQV79cRrZALSHz26FpQ0MyKsVo2Vq-fSQYTiU/edit?usp=sharing)
+
 ## Воркфлоу запила фичи:
 1.    Создать майлстоун
 1.    Создать issues
