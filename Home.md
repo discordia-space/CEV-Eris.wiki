@@ -37,4 +37,4 @@ git merge —no-ff sample_branch_123
 
 //Убедился, что все коммиты, относящиеся к обновлению из нашей ветки встали поверх последнего коммита мастера
 
-git push git@github.com:Algol12/CEV-Eris.git master
+git push git@github.com:Algol12/CEV-Eris.git master!
